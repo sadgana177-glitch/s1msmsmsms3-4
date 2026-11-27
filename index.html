@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مهندسة الرياضيات – الصف الثامن 4-3</title>
+<style>
+:root{--bg:#0b1b3a;--card:#102a56ee;--ac:#ffd166;--tx:#eef3ff;--ok:#4ade80;--bad:#f87171;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;font-family:Tahoma,"Segoe UI",Arial,sans-serif;color:var(--tx);background-color:var(--bg);
+background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><g fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.3'><path d='M0 0H240M0 60H240M0 120H240M0 180H240M60 0V240M120 0V240M180 0V240'/><path d='M20 200L100 200L60 130Z' stroke-opacity='.2'/><path d='M140 110L220 110L180 40Z' stroke-opacity='.2'/><circle cx='60' cy='60' r='34' stroke-opacity='.14'/><path d='M60 60L94 60M60 60L84 36' stroke-opacity='.18'/><path d='M150 160a30 30 0 0 1 40 0' stroke-opacity='.2'/></g></svg>"),radial-gradient(circle at 20% 0,#1d4ed8 0,transparent 55%),linear-gradient(160deg,#0b1b3a,#06112a)}
+.wrap{max-width:860px;margin:auto;padding:16px}
+.brand{text-align:center;margin:10px 0 18px}.brand h1{margin:0;font-size:clamp(28px,7vw,46px);color:var(--ac);letter-spacing:.5px}
+.brand p{margin:6px 0 0;font-size:18px;opacity:.9}
+.card{background:var(--card);border:1px solid #ffffff22;border-radius:18px;padding:18px;margin:14px 0;backdrop-filter:blur(4px)}
+input[type=text],input[type=password],input[type=tel]{width:100%;padding:13px;border-radius:12px;border:2px solid #ffffff44;background:#0a1633;color:var(--tx);font-size:18px;text-align:center;font-family:inherit}
+button{font-family:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;font-size:17px;font-weight:bold;background:var(--ac);color:#10244d}
+button.g{background:#ffffff1f;color:var(--tx)}button:disabled{opacity:.4;cursor:not-allowed}
+.msg{min-height:22px;margin-top:8px;color:var(--bad);text-align:center}
+.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px}
+.ic{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;text-decoration:none;color:var(--tx);background:#ffffff12;border:1px solid #ffffff2a;border-radius:16px;padding:14px 8px;font-size:14px;line-height:1.5}
+.ic b{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:27px}
+.tabs{display:flex;gap:10px}.tabs button{flex:1;background:#ffffff1f;color:var(--tx)}.tabs button.on{background:var(--ac);color:#10244d}
+.hide{display:none!important}
+.prob h3{color:var(--ac);margin:0 0 8px}.given{background:#0a163399;border-radius:12px;padding:10px 14px;margin:8px 0}
+.step{background:#16a34a22;border-right:4px solid var(--ok);border-radius:10px;padding:9px 12px;margin:8px 0;animation:f .4s}
+@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.fig{display:block;margin:8px auto;max-width:300px;width:100%}.fig *{vector-effect:non-scaling-stroke}
+.q{padding:12px 0;border-top:1px solid #ffffff22}.q label{display:block;margin:6px 0;padding:10px 12px;border-radius:10px;background:#ffffff12;cursor:pointer}
+.q input{margin-left:8px}.ok{color:var(--ok)}.no{color:var(--bad)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+</style></head><body><div class="wrap">
+<div class="brand"><h1>📐 مهندسة الرياضيات</h1><p>الصف الثامن 4-3 • تطابق مثلثين بضلعين والزاوية المحدّدة بهما (ض . ز . ض)</p></div>
+
+<section id="gate" class="card">
+<h2 style="margin-top:0;text-align:center">🔒 أدخل كلمة السر للدخول</h2>
+<input id="pw" type="password" placeholder="كلمة السر" autocomplete="off">
+<div class="msg" id="gm"></div>
+<button id="gb" style="width:100%">دخول</button>
+<div class="icons">
+<a class="ic" target="_blank" rel="noopener" href="https://wa.me/96569943365"><b style="background:#25d366">💬</b>للاستفسارات اضغط هنا<br><span dir="ltr">+96569943365</span></a>
+<a class="ic" target="_blank" rel="noopener" href="https://t.me/+pjyOcLAg1NY3ZTRk"><b style="background:#229ed9">✈️</b>الانضمام إلى التليجرام لمزيد من الملفات</a>
+<a class="ic" target="_blank" rel="noopener" href="https://www.instagram.com/seddd.ra?avpt=MWhodWRzcWlseTE5cQ%3D%3D&utm_source=qr"><b style="background:linear-gradient(45deg,#f9a03f,#d6249f,#285aeb)">📸</b>للمزيد من الاختبارات انضم إلى انستجرام</a>
+<a class="ic" target="_blank" rel="noopener" href="https://chat.whatsapp.com/EvF5xxo70IkLfv2zuS9FWO"><b style="background:#128c7e">👥</b>الانضمام إلى مجتمع الواتساب</a>
+<a class="ic" target="_blank" rel="noopener" href="https://wa.me/201023083227"><b style="background:#7c3aed">📞</b>اضغط هنا للتواصل</a>
+</div>
+<div style="text-align:center;margin-top:14px"><button class="g hide" id="tgate">⚙️ خيارات المعلم</button></div>
+</section>
+
+<section id="app" class="hide">
+<div class="top"><div class="tabs" style="flex:1"><button id="t1" class="on">📘 شرح تفاعلي</button><button id="t2">📝 الاختبار</button></div><button class="g hide" id="tapp">⚙️</button></div>
+<div id="v1"></div>
+<div id="v2" class="hide"></div>
+</section>
+
+<section id="teach" class="card hide">
+<h3 style="margin-top:0">⚙️ خيارات المعلم</h3>
+<label>كلمة سر دخول الطلاب (للشرح والاختبار)</label><input id="np" type="text" placeholder="كلمة سر جديدة">
+<label style="display:block;margin-top:10px">رقم واتساب المعلم لاستقبال النتائج (بالصيغة الدولية بدون +)</label><input id="nph" type="tel" dir="ltr">
+<div class="msg" id="tm"></div>
+<div style="display:flex;gap:10px"><button id="ts">حفظ ونشر</button><button class="g" id="tc">إغلاق</button></div>
+<p style="font-size:13px;opacity:.8">عند الحفظ تُنشر نسخة جديدة من الصفحة وتتحدث عند جميع الطلاب.</p>
+</section>
+</div>
+<script type="application/json" id="state">{"h":"03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4","ph":"201023083227"}</script>
+<script>
+const $=i=>document.getElementById(i);
+let ST=JSON.parse($("state").textContent);
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,"0")).join("");
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+let owner=false;
+(async()=>{try{const u=await claude.use("user");owner=u?!!(await u.isOwner()):false;if(owner){$("tgate").classList.remove("hide");$("tapp").classList.remove("hide")}}catch(e){}})();
+function enter(){$("gate").classList.add("hide");$("app").classList.remove("hide");window.scrollTo(0,0)}
+try{if(sessionStorage.getItem("ok")===ST.h)enter()}catch(e){}
+async function login(){const v=$("pw").value.trim();if(!v){$("gm").textContent="اكتب كلمة السر أولاً";return}
+if(await sha(v)===ST.h){try{sessionStorage.setItem("ok",ST.h)}catch(e){}enter()}else $("gm").textContent="كلمة السر غير صحيحة"}
+$("gb").onclick=login;$("pw").onkeydown=e=>{if(e.key==="Enter")login()};
+$("t1").onclick=()=>tab(1);$("t2").onclick=()=>tab(2);
+function tab(n){$("v1").classList.toggle("hide",n!=1);$("v2").classList.toggle("hide",n!=2);$("t1").classList.toggle("on",n==1);$("t2").classList.toggle("on",n==2)}
+/* teacher */
+const openT=()=>{$("teach").classList.remove("hide");$("nph").value=ST.ph;$("teach").scrollIntoView()};
+$("tgate").onclick=openT;$("tapp").onclick=openT;$("tc").onclick=()=>$("teach").classList.add("hide");
+$("ts").onclick=async()=>{const p=$("np").value.trim(),ph=$("nph").value.replace(/\D/g,"");const m=$("tm");m.style.color="var(--bad)";
+if(p&&p.length<3){m.textContent="كلمة السر قصيرة جدا";return}
+if(!ph){m.textContent="اكتب رقم واتساب صحيح";return}
+try{const n={h:p?await sha(p):ST.h,ph};const art=await claude.use("artifact");let src=await(await fetch(location.href.split("#")[0])).text();
+src=src.replace(/(<script type="application\/json" id="state">)[\s\S]*?(<\/script>)/,(x,a,b)=>a+JSON.stringify(n)+b);
+await art.publish(src);ST=n;m.style.color="var(--ok)";m.textContent="تم الحفظ"}catch(e){m.textContent="تعذر الحفظ، افتح الصفحة من حسابك كمالك وحاول مرة أخرى"}};
+/* explanation */
+const F=(s)=>`<svg class="fig" viewBox="0 0 300 150" fill="none" stroke="#9cc3ff" stroke-width="2" font-size="14" fill-opacity="1">${s}</svg>`;
+const T=(x,y,t)=>`<text x="${x}" y="${y}" fill="#ffd166" stroke="none">${t}</text>`;
+const P=[
+{t:"المسألة 1: منصّف زاوية الرأس",f:F(`<path d="M150 10L40 140H260Z"/><path d="M150 10V140" stroke="#ffd166"/>${T(146,8,"أ")}${T(24,148,"ب")}${T(262,148,"جـ")}${T(154,148,"و")}`),
+g:["أب ≅ أجـ","أو منصّف ∠(ب أ جـ)","ق(∠ب أ جـ) = ٧٠°"],q:"أثبت أن Δ ب أ و ≅ Δ جـ أ و ثم أوجد ق(∠ب أ و)",
+s:["في Δ ب أ و ، Δ جـ أ و :","(١) أب ≅ أجـ (معطى)","(٢) أو منصّف زاوية الرأس ⇐ ق(∠ب أ و) = ق(∠جـ أ و)","(٣) أو ضلع مشترك","∴ Δ ب أ و ≅ Δ جـ أ و (ض . ز . ض)","ق(∠ب أ و) = ٧٠° ÷ ٢ = ٣٥°"]},
+{t:"المسألة 2: المتوازيان والقاطع",f:F(`<path d="M40 20H230L260 130H70Z"/><path d="M230 20L70 130" stroke="#ffd166"/>${T(24,20,"ع")}${T(232,14,"س")}${T(264,134,"ص")}${T(54,140,"ل")}`),
+g:["س ع ≅ ل ص","س ع // ل ص","ل ع = ١٢ سم"],q:"أثبت أن Δ ل س ع ≅ Δ س ل ص ثم أوجد س ص",
+s:["في Δ ل س ع ، Δ س ل ص :","(١) س ع ≅ ل ص (معطى)","(٢) ق(∠ل س ع) = ق(∠س ل ص) (بالتبادل والتوازي)","(٣) س ل ضلع مشترك","∴ Δ ل س ع ≅ Δ س ل ص (ض . ز . ض)","وينتج من التطابق أن س ص = ل ع = ١٢ سم"]},
+{t:"المسألة 3: مستقيمان متقاطعان",f:F(`<path d="M40 130L260 20M60 20L240 130"/>${T(262,18,"أ")}${T(30,138,"جـ")}${T(46,16,"د")}${T(244,140,"ب")}${T(144,70,"م")}`),
+g:["م منتصف أ جـ ، وم منتصف ب د","ق(∠أ) = ٥٠°"],q:"أثبت أن Δ أ م ب ≅ Δ جـ م د ثم أوجد ق(∠جـ)",
+s:["في Δ أ م ب ، Δ جـ م د :","(١) أم ≅ جـ م (م منتصف أ جـ)","(٢) ق(∠أ م ب) = ق(∠جـ م د) (متقابلتان بالرأس)","(٣) م ب ≅ م د (م منتصف ب د)","∴ Δ أ م ب ≅ Δ جـ م د (ض . ز . ض)","الزاويتان المتناظرتان متساويتان ⇐ ق(∠جـ) = ق(∠أ) = ٥٠°"]},
+{t:"المسألة 4: المستطيل",f:F(`<path d="M40 20H260V130H40Z"/><path d="M40 20L260 75L40 130" stroke="#ffd166"/>${T(24,18,"ل")}${T(262,16,"س")}${T(264,140,"ص")}${T(24,140,"ع")}${T(266,78,"هـ")}`),
+g:["س ص ع ل مستطيل","هـ منتصف س ص ، س ص = ١٠ سم"],q:"أثبت أن هـ ل = هـ ع",
+s:["في Δ هـ س ل ، Δ هـ ص ع :","(١) س هـ = هـ ص = ٥ سم (هـ منتصف س ص)","(٢) ق(∠س) = ق(∠ص) = ٩٠° (زوايا المستطيل قوائم)","(٣) س ل ≅ ص ع (ضلعان متقابلان في المستطيل)","∴ Δ هـ س ل ≅ Δ هـ ص ع (ض . ز . ض)","وينتج من التطابق أن هـ ل = هـ ع"]},
+{t:"المسألة 5: هل المعلومات كافية؟",f:F(`<path d="M20 130L100 20L130 130Z"/><path d="M170 130L250 20L280 130Z"/>${T(60,80,"٨")}${T(122,100,"٦")}${T(210,80,"٨")}${T(272,100,"٦")}${T(104,122,"٥٥°")}${T(254,122,"٥٥°")}`),
+g:["مثلثان فيهما ضلعان ٨ سم و ٦ سم","زاوية قياسها ٥٥° ليست محصورة بين الضلعين"],q:"قال سالم: المثلثان متطابقان (ض . ز . ض)، وقالت منى: المعلومات غير كافية. من على صواب؟",
+s:["شرط (ض . ز . ض): الزاوية يجب أن تكون محصورة بين الضلعين المتطابقين","هنا الزاوية ٥٥° ليست بين الضلعين ٨ و ٦","إذن لا يمكن تطبيق (ض . ز . ض)","✅ منى على صواب: المعلومات غير كافية لإثبات التطابق"]}];
+$("v1").innerHTML=`<div class="card"><h3 style="margin-top:0;color:var(--ac)">القاعدة</h3>يتطابق المثلثان إذا تطابق <b>ضلعان والزاوية المحصورة بينهما</b> في أحد المثلثين مع نظائرها في المثلث الآخر. ويُرمز لها: <b>(ض . ز . ض)</b><br>تذكّر: الزوايا المتبادلة بين متوازيين متطابقة • زاويتا القاعدة في المثلث المتطابق الضلعين متطابقتان</div>`+
+P.map((p,i)=>`<div class="card prob"><h3>${p.t}</h3>${p.f}<div class="given"><b>المعطيات:</b><br>${p.g.join("<br>")}</div><b>المطلوب:</b> ${p.q}<div id="st${i}"></div><button style="margin-top:10px" id="nb${i}">الخطوة التالية ◀</button></div>`).join("");
+P.forEach((p,i)=>{let k=0;$("nb"+i).onclick=()=>{const d=document.createElement("div");d.className="step";d.textContent=p.s[k++];$("st"+i).appendChild(d);if(k>=p.s.length){$("nb"+i).disabled=true;$("nb"+i).textContent="انتهى الحل ✔"}}});
+/* quiz */
+let QS=[],ans=[];
+function mk(q,c,w){const o=sh([c,...w.filter(x=>x!==c)].slice(0,4));return{q,o,c:o.indexOf(c)}}
+function gen(){const a=R(5,9),b=R(10,15),th=R(3,8)*10,k=R(2,8)*10,n=R(6,14),x=R(2,9)*2,ap=R(4,8)*10+10;const inc=R(0,1);
+return[
+mk(`مثلثان: في الأول ضلعان ${a} سم و ${b} سم، وفي الثاني ضلعان ${a} سم و ${b} سم. ${inc?`الزاوية بين الضلعين في كل منهما ${th}°`:`الزاوية ${th}° في كل منهما ليست بين الضلعين`}. هل يتطابقان؟`,inc?"نعم (ض . ز . ض)":"المعلومات غير كافية",inc?["المعلومات غير كافية","لا","نعم بشرط (ض . ض . ض)"]:["نعم (ض . ز . ض)","نعم دائما","لا يتطابقان أبدا"]),
+mk(`في Δ أ ب جـ: أب ≅ أجـ ، و أو منصّف ∠أ وقياسها ${2*k}°. فإن ق(∠ب أ و) =`,k+"°",[2*k+"°",(k+10)+"°",(180-2*k)+"°"]),
+mk(`س ع // ل ص ، س ع ≅ ل ص ، وطول ل ع = ${n} سم. فإن س ص =`,n+" سم",[(n+2)+" سم",(2*n)+" سم",(n-1)+" سم"]),
+mk(`م منتصف أ جـ و ب د ، ق(∠أ) = ${ap}° في Δ أ م ب ≅ Δ جـ م د. فإن ق(∠جـ) =`,ap+"°",[(180-ap)+"°",(ap/2)+"°",(ap+10)+"°"]),
+mk(`س ص ع ل مستطيل، هـ منتصف س ص، وس ص = ${2*x} سم. فإن س هـ =`,x+" سم",[2*x+" سم",(x+2)+" سم",(x/2)+" سم"]),
+mk(`مثلث متطابق الضلعين قياس زاوية رأسه ${ap}°. فإن قياس كل من زاويتي القاعدة =`,((180-ap)/2)+"°",[(180-ap)+"°",ap+"°",((180-ap)/2+5)+"°"])]}
+function startQ(){QS=gen();ans=[];const nm=$("nm").value.trim();if(!nm){$("qm").textContent="اكتب اسم الطالب أولاً (إجباري)";return}
+$("v2").innerHTML=`<div class="card"><b>الطالب:</b> <span id="sn"></span>${QS.map((q,i)=>`<div class="q"><b>${i+1}) ${q.q}</b>${q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}">${o}</label>`).join("")}</div>`).join("")}<button id="fin">إنهاء وعرض النتيجة</button><div class="msg" id="fm"></div></div>`;
+$("sn").textContent=nm;$("fin").onclick=()=>finish(nm)}
+function finish(nm){let s=0;const sel=QS.map((q,i)=>{const e=document.querySelector(`input[name=q${i}]:checked`);return e?+e.value:-1});
+if(sel.includes(-1)){$("fm").textContent="أجب عن جميع الأسئلة أولا";return}
+const det=QS.map((q,i)=>{const r=sel[i]===q.c;if(r)s++;return`<div class="q ${r?"ok":"no"}">${i+1}) ${r?"✔ صحيحة":"✘ خاطئة"} — الإجابة الصحيحة: ${q.o[q.c]}</div>`}).join("");
+const msg=`مهندسة الرياضيات - الصف الثامن 4-3\nاسم الطالب: ${nm}\nنتيجة الاختبار: ${s} من ${QS.length}`;
+$("v2").innerHTML=`<div class="card"><h2 style="margin-top:0">النتيجة: ${s} / ${QS.length}</h2><div id="sn2"></div>${det}<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><a id="wa" target="_blank" rel="noopener"><button>📤 إرسال النتيجة للمعلم عبر واتساب</button></a><button class="g" id="again">اختبار جديد</button></div></div>`;
+$("sn2").textContent="الطالب: "+nm;$("wa").href="https://wa.me/"+ST.ph+"?text="+encodeURIComponent(msg);$("again").onclick=quizHome}
+function quizHome(){$("v2").innerHTML=`<div class="card"><h3 style="margin-top:0;color:var(--ac)">الاختبار</h3><p>6 أسئلة من أفكار الدرس بأرقام جديدة في كل مرة. اكتب اسمك ثم ابدأ.</p><input id="nm" type="text" placeholder="اسم الطالب (إجباري)"><div class="msg" id="qm"></div><button id="qs" style="width:100%">ابدأ الاختبار</button></div>`;$("qs").onclick=startQ}
+quizHome();
+</script></body></html>
